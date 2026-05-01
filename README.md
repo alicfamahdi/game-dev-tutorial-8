@@ -1,0 +1,5 @@
+> Jangan lupa jelaskan secara ringkas nilai `Spawn Rate` yang dipilih atau balancing lainnya yang kamu lakukan di dalam berkas `README.md` di root repositori pengerjaan tutorial 8.
+
+Saya memilih `Spawn Rate` di kisaran nilai 2-3. Secara playtest, dapat terasa bahwa `Spawn Rate` 0.5 detik itu *virtually impossible* untuk dilewati, sedangkan untuk 5 detik, pemain mungkin akan merasa bahwa level terlalu mudah dan alhasil cepat bosan. 
+Kisaran 2-3 detik berada tepat di tengah kisaran 0.5-5 tersebut. Menurut saya, `Spawn Rate` perlu disesuaikan ke dalam konteks game juga. Misalnya, untuk level ini, saya menganggap bahwa ini adalah level pertama dari game, maka rintangan yang ada seharusnya masih cukup mudah. Jika langsung diberikan rintangan yang sulit, pemain akan cepat frustrasi dengan game dan Rage Quit dibanding lanjut.
+Secara spesifik, saya memilih angka 2.7 detik karena sebagai level pertama masih mudah. `Spawn Rate` 2 detik mungkin dapat digunakan pada level yang lebih intermediate.
